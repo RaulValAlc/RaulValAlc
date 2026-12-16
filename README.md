@@ -127,7 +127,7 @@ Actualmente estoy trabajando en ampliar el comparador de precios y mejorar la ex
 Proyecto personal centrado en la organización de tareas y recordatorios.
 
 <a href="https://github.com/RaulValAlc/AppNotificaciones">
-  <img src="https://img.shields.io/badge/Ver_proyectos-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 ---
