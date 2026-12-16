@@ -19,6 +19,9 @@
 </p>
 
 <p align="center">
+  <a href="https://raulvalalc.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="https://www.linkedin.com/in/rvaleroalc">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -44,6 +47,19 @@ I'm passionate about programming, application development and solving problems t
 - 💻 Building personal full-stack projects.
 - 🎯 My goal is to become a skilled software developer and build useful, efficient and high-quality applications.
 - 🏊‍♂️ Triathlon, sports and chess enthusiast.
+
+---
+
+## 🌐 My Portfolio
+
+Discover more about me, my skills, my education
+and my personal projects on my website.
+
+<p align="center">
+  <a href="https://raulvalalc.netlify.app/">
+    <img src="https://img.shields.io/badge/Visit_my_portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My portfolio"/>
+  </a>
+</p>
 
 ---
 
