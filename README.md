@@ -20,6 +20,9 @@
 
 <!-- CONTACTO -->
 <p align="center">
+  <a href="https://raulvalalc.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="https://www.linkedin.com/in/rvaleroalc">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -45,6 +48,19 @@ Me interesa la programación, el desarrollo de aplicaciones y la resolución de 
 - 💻 Desarrollando proyectos personales full-stack.
 - 🎯 Mi objetivo es seguir creciendo como programador y crear aplicaciones útiles, eficientes y de calidad.
 - 🏊‍♂️ Aficionado al triatlón, el deporte y el ajedrez.
+
+---
+
+## 🌐 Mi portfolio
+
+Descubre más sobre mí, mis habilidades, mi formación
+y mis proyectos personales en mi página web.
+
+<p align="center">
+  <a href="https://raulvalalc.netlify.app/">
+    <img src="https://img.shields.io/badge/Visitar_mi_portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mi portfolio"/>
+  </a>
+</p>
 
 ---
 
