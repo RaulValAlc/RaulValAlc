@@ -125,7 +125,7 @@ I'm currently working on expanding the price comparison system and improving the
 
 A personal project focused on organizing tasks and reminders.
 
-<a href="https://github.com/RaulValAlc?tab=repositories">
+<a href="https://github.com/RaulValAlc/AppNotificaciones">
   <img src="https://img.shields.io/badge/View_projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
